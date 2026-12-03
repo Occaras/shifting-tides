@@ -1,6 +1,7 @@
 # Shifting Tides
 
-<img width="1285" height="726" alt="image" src="https://github.com/user-attachments/assets/c0dd22b3-00fe-41e4-87d0-0bace82e7eb2" />
+<img width="1285" height="726" alt="image" src="https://github.com/user-attachments/assets/63895776-ebc1-4ee5-a89e-dc6eee58e809" />
+
 
 A turn-based grid puzzle about crossing a tidal coastline. Every action you take
 advances a fixed tide clock by one tick, and the puzzle is reading the clock.
